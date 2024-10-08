@@ -1,17 +1,17 @@
-Accueil
+* Accueil
 
-Concept
+* Concept
 
-But du jeu
+* But du jeu
 
-Séquence de Jeu
+* Séquence de Jeu
 
-Choix des Personnages
+* Choix des Personnages
 
-Choix de l'Arène
+* Choix de l'Arène
 
-Phase de Jeu
+* Phase de Jeu
 
-Fin de Phase de Jeu
+* Fin de Phase de Jeu
 
-Gameplay
+* Gameplay
