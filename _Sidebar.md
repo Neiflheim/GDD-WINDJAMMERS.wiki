@@ -1,4 +1,5 @@
-* Accueil * Concept
+* Accueil
+* Concept
 
 * But du jeu
 
