@@ -1,1 +1,0 @@
-Bienvenue sur le wiki qui fera office GDD pour WindJammers.
