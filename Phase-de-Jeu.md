@@ -1,6 +1,6 @@
 Une fois l'Arène choisit, la Phase de Jeu se lance. Elle se déroule de cette manière : 
 ***
-* **Affichage du versus des personnage**
+* Affichage du versus des personnage
 
 ![versus perso](https://github.com/user-attachments/assets/a12f8aa1-8dac-464d-8d38-2d6b00431218)
 ***
