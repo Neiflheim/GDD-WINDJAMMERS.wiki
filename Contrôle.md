@@ -20,9 +20,3 @@ Les dash sont des accélérations très rapide des personnages. Pour ce faire il
 > 
 > ![Dash](https://github.com/user-attachments/assets/803edc61-1fbe-431f-b3a8-ebdd0fbb2c98)
 ***
-
-# Lancés
-***
-
-
-***
