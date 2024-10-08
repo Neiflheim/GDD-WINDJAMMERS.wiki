@@ -14,3 +14,4 @@ C'est un jeu en vue de dessus à un ou deux joueurs en Joueur contre Joueur ou J
 ##   But du jeu
 ***
 L'objectif principal est de marquer le plus de points en envoyant le frisbee dans les zones de but de l'adversaire avant que le temps impartie ne soit écoulé.
+***
