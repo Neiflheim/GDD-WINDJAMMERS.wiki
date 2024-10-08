@@ -4,5 +4,5 @@ Le gameplay de **Windjammers** repose sur des mécaniques simples mais il est à
 * Choix des Personnages
 * Choix des Arènes
 * [Contrôle des déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-d%C3%A9placements)
-* Contrôle des lancés
+* [Contrôle des lancés](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-lanc%C3%A9s)
 * Stratégie et Timing
