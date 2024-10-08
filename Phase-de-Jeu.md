@@ -1,4 +1,4 @@
-Une fois l'Arène choisit, la Phase de Jeu se lance. Elle se déroule de cette manière : 
+Une fois l'Arène choisit, la **Phase de Jeu** se lance. Elle se déroule de cette manière : 
 ***
 * **Affichage du versus des personnage**
 
