@@ -1,6 +1,5 @@
 * Accueil
-  * Concept
-
+* Concept
 * But du jeu
 
 * Séquence de Jeu
