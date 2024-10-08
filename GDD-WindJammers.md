@@ -1,1 +1,3 @@
-Welcome to the GDD-WINDJAMMERS wiki!
+##  Concept
+
+# But du jeu
