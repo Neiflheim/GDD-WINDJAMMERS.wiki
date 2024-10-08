@@ -1,6 +1,6 @@
 * Accueil
 
-* * Concept
+ * Concept
 
 * But du jeu
 
