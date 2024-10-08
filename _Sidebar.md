@@ -1,6 +1,5 @@
 1. [Accueil](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki)
-   1. Concept
-   1. But du jeu
+
 1. Séquence de Jeu
    1. Choix des Personnages
    1. Choix de l'Arène
