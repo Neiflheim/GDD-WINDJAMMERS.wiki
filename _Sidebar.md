@@ -1,5 +1,6 @@
 1. [Accueil](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki)
 
 1. [Séquence de Jeu](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/S%C3%A9quence-de-Jeu)
+   1. Phase de Jeu
 
 1. [Gameplay](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Gameplay)
