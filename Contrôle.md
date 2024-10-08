@@ -13,7 +13,6 @@ Les déplacements en 8 directions s'effectuent grâce au joystick.
 ![Exemples2 deplacements](https://github.com/user-attachments/assets/a8482bc2-8895-4bd9-bbe9-ea9029b25dd7)
 
 
-
 ## Dash
 Les dash sont des accélérations très rapide des personnages. Pour ce faire il faut juste appuyer sur le bouton A tout en allant dans une direction.
 
