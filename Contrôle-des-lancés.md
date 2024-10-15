@@ -43,5 +43,8 @@ Pour pouvoir effectuer un coup spécial, il faut :
 ![ult2](https://github.com/user-attachments/assets/1a95985c-c5a2-4b6e-851f-2363b7acb9d8)
 
 
-Une fois le coupe spécial chargé, il existe plusieurs façons de l'utiliser
+Une fois le coupe spécial chargé, il existe plusieurs façons de l'utiliser : 
+* Direction + A = Coup spécial contrôlé (selon le personnage)
+* B = Lob surpuissant (très rapide)
+* Demi-cercle + A = Super lancé à effet (le disque fait plusieurs tours)
 ***
