@@ -18,7 +18,7 @@ Ils sont réparties en différentes catégories :
 ![mita](https://github.com/user-attachments/assets/d88372cd-ef1b-4de8-8bf4-709f67f16e3f)
 
 
-* **Japon**
+* **Pays** : Japon
 * **Taille** : 170cm
 * **Poids** : 55kg
 * **Age** : 22
@@ -26,4 +26,7 @@ Ils sont réparties en différentes catégories :
 * **Vitesse de lancé** : F (environ 82.44km/h)
 * **Puissance des effets** : A
 * **Vitesse de déplacement** : A
+* **Vitesse de Dash** : F
+* **Dextérité** : B
+* **Coup Spéciaux** : _Lightning Wave_ ou _Fire Snake_. Elle lance le disque en une vague de flamme qui serpente l'arène.
 ***
