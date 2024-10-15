@@ -1,6 +1,6 @@
-Le premier joueur a gagner deux **deux rounds** gagne le match. Un round dure 60 secondes.
+Le premier joueur a gagner deux **deux rounds** gagne le match. Un round dure **60 secondes**.
 
-Lors des phases de jeu, il existe deux moyens pour gagner le round : 
+Lors des phases de jeu, il existe **deux moyens** pour gagner le round : 
 * Atteindre ou dépasser 12 points
 * Avoir le plus de fin à la fin du round
 
@@ -19,4 +19,6 @@ Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et 
 ### Lob
 Un lob réussi donne 2 points.
 
-![lob](https://github.com/user-attachments/assets/389cd227-9cbb-40e4-b7bc-cef53d763120)
+<img src="https://github.com/user-attachments/assets/389cd227-9cbb-40e4-b7bc-cef53d763120" alt="Image" height="400" width="520">
+
+***
