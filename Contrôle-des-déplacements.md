@@ -1,4 +1,5 @@
 ![Controles](https://github.com/user-attachments/assets/8cbca393-282a-4bfb-b3cf-b2ae364bcba9)
+
 Les déplacements peuvent se faire lorsque le joueurs n'as pas le disque volant.
 
 # Déplacements
