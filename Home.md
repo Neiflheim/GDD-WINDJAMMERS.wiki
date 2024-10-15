@@ -3,6 +3,7 @@
 * **Développer** : Data East (Japon)
 * **Année de sortie** : 1994
 * **Support** : Neo-Geo
+* **Nombre de Joueurs** : 1-2
 ***
 #   Genre et Concept
 ## Genre
