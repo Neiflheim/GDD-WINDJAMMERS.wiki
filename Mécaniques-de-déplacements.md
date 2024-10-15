@@ -8,4 +8,5 @@ Lors de ses déplacement, si le disque volant cogne de dos du personnage celui-c
 ![stun3](https://github.com/user-attachments/assets/c0f8ddc4-f6e5-4bbb-9904-7b14176ba8e4)
 ***
 ## Le Dash
-Le dash se lance instantanément à l'appuie du bouton A mais a un temps de recovery. Un dash ne peux donc pas être utiliser instantanément après un autre dash. 
+Le dash se lance instantanément à l'appuie du bouton A mais a un temps de recovery. Un dash ne peux donc pas être utiliser instantanément après un autre dash.
+***
