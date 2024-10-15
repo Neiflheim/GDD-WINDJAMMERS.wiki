@@ -28,5 +28,40 @@ Ils sont réparties en différentes catégories :
 * **Vitesse de déplacement** : A
 * **Vitesse de Dash** : F
 * **Dextérité** : B
-* **Coup Spéciaux** : _Lightning Wave_ ou _Fire Snake_. Elle lance le disque en une vague de flamme qui serpente l'arène.
+* **Coups Spéciaux** : _Lightning Wave_ ou _Fire Snake_. Elle lance le disque en une vague de flamme qui serpente l'arène.
+***
+### **Beeho Yoo**
+![yoo](https://github.com/user-attachments/assets/571c8764-3e31-407f-9c5e-5529d597cd73)
+
+
+* **Pays** : Corée du Sud
+* **Taille** : 180cm
+* **Poids** : 73kg
+* **Age** : 20
+* **Rapidité / Puissance** : 80% / 20%
+* **Vitesse de lancé** : E (environ 86.96km/h)
+* **Puissance des effets** : B
+* **Vitesse de déplacement** : B
+* **Vitesse de Dash** : E
+* **Dextérité** : A
+* **Coup Spécial** : _Sideburner_. Envoie le disque volant sur un des cotés de l'arène, il longe le côté en accélérant de plus en plus.
+***
+
+## Les Intermédiaires
+***
+### **Jordi Costa**
+![costa](https://github.com/user-attachments/assets/7076e7ee-9922-44a6-aa3e-ca3aac9807fe)
+
+
+* **Pays** : Espagne
+* **Taille** : 198cm
+* **Poids** : 105kg
+* **Age** : 24
+* **Rapidité / Puissance** : 60% / 40%
+* **Vitesse de lancé** : D (environ 94.76km/h)
+* **Puissance des effets** : C
+* **Vitesse de déplacement** : D
+* **Vitesse de Dash** : B
+* **Dextérité** : D
+* **Coup Spécial** : _Rocket Diagonal_. Le disque volant faire de petits zigzags qui augmente de taille de plus en plus.
 ***
