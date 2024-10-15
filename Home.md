@@ -2,7 +2,7 @@
 
 * **Développer** : Data East (Japon)
 * **Année de sortie** : 1994
-* **Support** : Neo.Geo
+* **Support** : Neo-Geo
 ***
 #   Genre et Concept
 ## Genre
