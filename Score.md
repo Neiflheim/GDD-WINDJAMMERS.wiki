@@ -1,1 +1,14 @@
-hgfdhfhg
+Le premier joueur a gagner deux **deux rounds** gagne le match. Un round dure 60 secondes.
+
+Lors des phases de jeu, il existe deux moyens pour gagner le round : 
+* Atteindre ou dépasser 12 points
+* Avoir le plus de fin à la fin du round
+
+### Marquer des points
+Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et rouges de l'adversaire.
+* Zone Jaune : 3 points
+* Zone Rouge : 5 points
+
+![plage](https://github.com/user-attachments/assets/49fc394d-45bf-4c75-9c91-1b38424250a5)
+![zone_2](https://github.com/user-attachments/assets/1d456f39-40ec-4799-817a-b3a32010cb9a)
+![zone_3](https://github.com/user-attachments/assets/60b92b1b-f538-4a78-90ac-2884a7d2a3ab)
