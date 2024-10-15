@@ -1,1 +1,1 @@
-## Bienvenue sur le wiki qui fera office GDD pour le jeu [WindJammers](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/GDD-WindJammers).
+## Bienvenue sur le wiki qui fera office GDD pour le jeu [WindJammers](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki).
