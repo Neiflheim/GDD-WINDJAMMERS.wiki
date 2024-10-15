@@ -1,13 +1,13 @@
 ![Controles](https://github.com/user-attachments/assets/3939b303-b5c6-4c2f-aa6f-f90f470de1fc)
 
-Lorsque le joueur a le disque volant, il passe en mode attaque. Il ne peut plus se déplacer et toutes les commandes sont utiliser pour les lancés.
+Lorsque le joueur a le disque volant, il passe en mode **attaque**. Il ne peut plus se déplacer et toutes les commandes sont utiliser pour les lancés. Pour n'importe quel type de lancé : **au plus le joueur gardera le disque volant sur lui avant de le lancer, au moins le lancé sera puissant et rapide**.
 
 # Les lancés
 ## Lancés sans effets
 ***
 ![Dash_LancéSansEffet](https://github.com/user-attachments/assets/a8d3014a-88b2-4d19-87c1-7fe286d75668)
 
-En mettant le joystick dans une direction et en appuyant sur A, le joueur peux envoyer le disque volant en ligne droite dans 7 directions différentes : 
+En mettant le joystick dans une **direction** et en appuyant sur **A**, le joueur peux envoyer le disque volant en ligne droite dans 7 directions différentes : 
 
 * Petites diagonales haut/bas (20°)
 * Moyenne diagonales haut/bas (40°)
@@ -18,7 +18,7 @@ En mettant le joystick dans une direction et en appuyant sur A, le joueur peux e
 ***
 ![Curve Shot](https://github.com/user-attachments/assets/8ea19391-cde4-451a-9d15-933301b96dd3)
 
-En effectuant un demi-cercle avant de viser pour choisir l'angle de lancé du disque volant, il prend un effet et ne part pas en ligne droite mais en arc de cercle dans la direction visée.
+En effectuant un **demi-cercle** avant de viser pour choisir l'angle de lancé du disque volant, il prend un effet et ne part pas en ligne droite mais en arc de cercle dans la direction visée.
 
 * Demi-cercle haut : arc de cercle qui vas vers le bas
 * Demi-cercle bas : arc de cercle qui vas vers le haut
@@ -28,11 +28,11 @@ En effectuant un demi-cercle avant de viser pour choisir l'angle de lancé du di
 ***
 ![lob](https://github.com/user-attachments/assets/85bbe800-9d9f-4047-8e43-dbd959260371)
 
-En visant dans les mêmes directions que pour faire un lancé classique mais en appuyant sur B, le joueurs fait un lob. Le disque volant par dans les airs et retombe à un emplacement sur le terrain. Pour défendre un lob, il faut être à l'emplacement ou le disque volant retombe au moment ou il atterrie.
+En visant dans les mêmes directions que pour faire un lancé classique mais en appuyant sur **B**, le joueurs fait un lob. Le disque volant par dans les airs et retombe à un emplacement sur le terrain. Pour défendre un lob, il faut être à l'emplacement ou le disque volant retombe au moment ou il atterrie.
 ***
 ## Coup Spéciaux
 ***
-Pour pouvoir effectuer un coup spécial, il faut : 
+Pour pouvoir effectuer un **coup spécial**, il faut : 
 
 * Appuyer sur A sans bouger pile au moment ou le disque volant arrive sur le personnage :
 
@@ -43,8 +43,10 @@ Pour pouvoir effectuer un coup spécial, il faut :
 ![ult2](https://github.com/user-attachments/assets/1a95985c-c5a2-4b6e-851f-2363b7acb9d8)
 
 
-Une fois le coupe spécial chargé, il existe plusieurs façons de l'utiliser : 
-* Direction + A = Coup spécial contrôlé (selon le personnage)
-* B = Lob surpuissant (très rapide)
-* Demi-cercle + A = Super lancé à effet (le disque fait plusieurs tours)
+Une fois le **coup spécial chargé**, il existe plusieurs façons de l'utiliser : 
+* Direction + A = **Coup spécial contrôlé** (selon le personnage)
+* B = **Lob surpuissant** (très rapide)
+* Demi-cercle + A = **Super lancé à effet** (le disque fait plusieurs tours)
+
+Il est également possible de renvoyer le coup spécial de son adversaire en effectuant un lancé rapide juste après avoir rattrapé le coup spécial adverse.
 ***
