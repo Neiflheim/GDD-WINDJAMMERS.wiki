@@ -35,7 +35,7 @@ La première étapes est de **sélectionner chacun son personnages** en JcJ. En 
 ## Concrete
 <img src="https://github.com/user-attachments/assets/0872936b-d689-447c-a695-e1db0944d849" alt="Image" height="400" width="520">
 
-* **Description** : Terrain goudronné en exterieur.
+* **Description** : Représente un terrain goudronné en exterieur.
 * **Taille** : Même taille que lawn
 * **Ordre zone de points** : Rouge - Jaune - Rouge
 * **Pourcentage de zone rouge** : 10%
@@ -44,7 +44,7 @@ La première étapes est de **sélectionner chacun son personnages** en JcJ. En 
 ## Clay
 <img src="https://github.com/user-attachments/assets/f74b8d67-8952-492b-bfe8-9e0fb1ebd1d3" alt="Image" height="400" width="520">
 
-* **Description** : Terrain extérieur sur terre battue.
+* **Description** : Représente un terrain extérieur sur terre battue.
 * **Taille** : Même taille que lawn
 * **Ordre zone de points** : Jaune - Rouge - Jaune
 * **Pourcentage de zone rouge** : 30%
