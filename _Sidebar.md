@@ -10,3 +10,5 @@
 1. [Personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)
 
 1. [Arènes](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Ar%C3%A8nes)
+
+1. [Mini-Jeu](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Mini%E2%80%90Jeux)
