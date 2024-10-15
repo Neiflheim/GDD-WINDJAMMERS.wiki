@@ -35,7 +35,7 @@ En mettant le joystick dans une **direction** et en appuyant sur **A**, le joueu
 ## Lancés avec effets
 ![Curve Shot](https://github.com/user-attachments/assets/8ea19391-cde4-451a-9d15-933301b96dd3)
 
-En effectuant un **demi-cercle** avant de viser pour choisir l'angle de lancé du disque volant, il prend un effet et ne part pas en ligne droite mais en arc de cercle dans la direction visée.
+En effectuant un **demi-cercle** avant de viser pour choisir l'angle de lancé du disque volant, il prend un effet et ne part pas en ligne droite mais en arc de cercle dans la direction visée (même direction qu'un lancé classique).
 
 * Demi-cercle haut : arc de cercle qui vas vers le bas
 * Demi-cercle bas : arc de cercle qui vas vers le haut
