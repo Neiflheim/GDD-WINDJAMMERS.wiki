@@ -8,4 +8,3 @@ Les aspects de la **Loop de Gameplay** sont :
 * Phase de Jeu
 * [Contrôle des déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-d%C3%A9placements)
 * [Contrôle des lancés](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-lanc%C3%A9s)
-* 
