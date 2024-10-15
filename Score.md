@@ -4,7 +4,7 @@ Lors des phases de jeu, il existe **deux moyens** pour gagner le round :
 * Atteindre ou dépasser 12 points
 * Avoir le plus de fin à la fin du round
 
-Si les joueurs ont le même nombre de points à la fin du compteur, ils gagnent tous les deux le round.
+Si les joueurs ont le même nombre de points à la fin du compteur, ils gagnent tous les deux le round. Si une autre égalité est faite, un dernier round décisif est lancé et le premier à marquer un point gagne le match.
 ***
 ## Marquer des points
 ### Lancer
