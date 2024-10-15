@@ -4,7 +4,7 @@ Les aspects de la **Loop de Gameplay** sont :
 
 * Choix du Mode de Jeu
 * Choix des [Personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)
-* Choix des Arènes
+* Choix des [Arènes](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Ar%C3%A8nes)
 * Phase de Jeu
 * [Contrôle des déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-d%C3%A9placements)
 * [Contrôle des lancés](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-lanc%C3%A9s)
