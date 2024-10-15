@@ -4,3 +4,4 @@
    1. [Phase de Jeu](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Phase-de-Jeu)
 
 1. [Gameplay](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Gameplay)
+   1. [Contrôle des Déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-d%C3%A9placements)
