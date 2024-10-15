@@ -1,8 +1,7 @@
 ![Controles](https://github.com/user-attachments/assets/8cbca393-282a-4bfb-b3cf-b2ae364bcba9)
 
-Lorsque le joueur n'a pas le disque volant, il est en mode défense. Toutes les commandes sont utilisées pour se déplacer.
-
 # Déplacements
+Lorsque le joueur n'a pas le disque volant, il est en mode défense. Toutes les commandes sont utilisées pour se déplacer.
 ***
 ## Déplacement de base
 Les déplacements en 8 directions s'effectuent grâce au joystick.
@@ -23,9 +22,8 @@ Les dash sont des accélérations très rapide des personnages. Pour ce faire il
 > ![Dash](https://github.com/user-attachments/assets/803edc61-1fbe-431f-b3a8-ebdd0fbb2c98)
 ***
 
-Lorsque le joueur a le disque volant, il passe en mode **attaque**. Il ne peut plus se déplacer et toutes les commandes sont utiliser pour les lancés. Pour n'importe quel type de lancé : **au plus le joueur gardera le disque volant sur lui avant de le lancer, au moins le lancé sera puissant et rapide**.
-
 # Les lancés
+Lorsque le joueur a le disque volant, il passe en mode **attaque**. Il ne peut plus se déplacer et toutes les commandes sont utiliser pour les lancés. Pour n'importe quel type de lancé : **au plus le joueur gardera le disque volant sur lui avant de le lancer, au moins le lancé sera puissant et rapide**.
 ## Lancés sans effets
 ***
 ![Dash_LancéSansEffet](https://github.com/user-attachments/assets/a8d3014a-88b2-4d19-87c1-7fe286d75668)
