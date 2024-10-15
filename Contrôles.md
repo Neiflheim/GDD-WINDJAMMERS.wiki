@@ -12,7 +12,7 @@ Les déplacements en 8 directions s'effectuent grâce au joystick.
 > 
 > ![Exemples1 deplacement](https://github.com/user-attachments/assets/9a3ea858-f573-4a27-a81a-2541baa5e164)
 ![Exemples2 deplacements](https://github.com/user-attachments/assets/a8482bc2-8895-4bd9-bbe9-ea9029b25dd7)
-
+***
 
 ## Dash
 Les dash sont des accélérations très rapide des personnages. Pour ce faire il faut juste appuyer sur le bouton A tout en allant dans une direction.
@@ -24,8 +24,8 @@ Les dash sont des accélérations très rapide des personnages. Pour ce faire il
 
 # Les lancés
 Lorsque le joueur a le disque volant, il passe en mode **attaque**. Il ne peut plus se déplacer et toutes les commandes sont utiliser pour les lancés. Pour n'importe quel type de lancé : **au plus le joueur gardera le disque volant sur lui avant de le lancer, au moins le lancé sera puissant et rapide**.
-## Lancés sans effets
 ***
+## Lancés sans effets
 ![Dash_LancéSansEffet](https://github.com/user-attachments/assets/a8d3014a-88b2-4d19-87c1-7fe286d75668)
 
 En mettant le joystick dans une **direction** et en appuyant sur **A**, le joueur peux envoyer le disque volant en ligne droite dans 7 directions différentes : 
@@ -36,7 +36,6 @@ En mettant le joystick dans une **direction** et en appuyant sur **A**, le joueu
 * Tout droit (90°)
 ***
 ## Lancés avec effets
-***
 ![Curve Shot](https://github.com/user-attachments/assets/8ea19391-cde4-451a-9d15-933301b96dd3)
 
 En effectuant un **demi-cercle** avant de viser pour choisir l'angle de lancé du disque volant, il prend un effet et ne part pas en ligne droite mais en arc de cercle dans la direction visée.
@@ -46,7 +45,6 @@ En effectuant un **demi-cercle** avant de viser pour choisir l'angle de lancé d
 
 ***
 ## Lobs
-***
 ![lob](https://github.com/user-attachments/assets/85bbe800-9d9f-4047-8e43-dbd959260371)
 
 En visant dans les mêmes directions que pour faire un lancé classique mais en appuyant sur **B**, le joueurs fait un lob. Le disque volant par dans les airs et retombe à un emplacement sur le terrain. Pour défendre un lob, il faut être à l'emplacement ou le disque volant retombe au moment ou il atterrie.
