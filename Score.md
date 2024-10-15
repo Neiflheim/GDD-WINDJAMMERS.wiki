@@ -4,7 +4,10 @@ Lors des phases de jeu, il existe deux moyens pour gagner le round :
 * Atteindre ou dépasser 12 points
 * Avoir le plus de fin à la fin du round
 
-### Marquer des points
+Si les joueurs ont le même nombre de points à la fin du compteur, ils gagnent tous les deux le round.
+***
+## Marquer des points
+### Lancer
 Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et rouges de l'adversaire.
 * Zone Jaune : 3 points
 * Zone Rouge : 5 points
@@ -12,3 +15,8 @@ Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et 
 ![plage](https://github.com/user-attachments/assets/49fc394d-45bf-4c75-9c91-1b38424250a5)
 ![zone_2](https://github.com/user-attachments/assets/1d456f39-40ec-4799-817a-b3a32010cb9a)
 ![zone_3](https://github.com/user-attachments/assets/60b92b1b-f538-4a78-90ac-2884a7d2a3ab)
+
+### Lob
+Un lob réussi donne 2 points.
+
+![lob](https://github.com/user-attachments/assets/389cd227-9cbb-40e4-b7bc-cef53d763120)
