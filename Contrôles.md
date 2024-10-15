@@ -22,7 +22,7 @@ Les dash sont des accélérations très rapide des personnages. Pour ce faire il
 > ![Dash](https://github.com/user-attachments/assets/803edc61-1fbe-431f-b3a8-ebdd0fbb2c98)
 ***
 
-# Les lancés
+# Lancés
 Lorsque le joueur a le disque volant, il passe en mode **attaque**. Il ne peut plus se déplacer et toutes les commandes sont utiliser pour les lancés. Pour n'importe quel type de lancé : **au plus le joueur gardera le disque volant sur lui avant de le lancer, au moins le lancé sera puissant et rapide**.
 ***
 ## Lancés sans effets
