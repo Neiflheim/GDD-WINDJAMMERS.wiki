@@ -4,3 +4,5 @@ La **puissance** des lancés avec ou sans effets et la **distance** des lobs von
 La **puissance** et la **distance**  vont : 
 * décroire exponentiellement au fur et a mesure que le personnage garde le disque
 * être maximale si le joueur était immobile lorsqu'il l'attrape et décroire avec un déplacement plus important
+
+## Coups spéciaux
