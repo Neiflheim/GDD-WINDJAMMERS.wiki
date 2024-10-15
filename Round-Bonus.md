@@ -9,5 +9,5 @@ Lorsque le disque commence à tomber et qu'il est suffisamment bas, appuyez sur 
 # Flying Disc Bowling
 ![bowling](https://github.com/user-attachments/assets/37147f49-eca2-41db-92ed-829eeb7c402c)
 
-Lancez le disque pour faire tomber le plus de quilles possible. Vous obtiendrez des bonus pour les spares et les strikes. Le lancer du disque se fait de la même manière qu'en jeu classique.
+Lancez le disque pour **faire tomber le plus de quilles possible**. Vous obtiendrez des bonus pour les spares et les strikes. Le lancer du disque se fait de la même manière qu'en jeu classique.
 ***
