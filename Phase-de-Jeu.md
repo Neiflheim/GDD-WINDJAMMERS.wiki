@@ -8,7 +8,7 @@ Une fois l'Arène choisit, la **Phase de Jeu** se lance. Elle se déroule de cet
 
 ![2](https://github.com/user-attachments/assets/d39fec01-ec6e-4d98-aff2-08077c6d62e5)
 ***
-* **Le joueur avec le plus de vitesse reçois le frisbee**
+* **Le joueur avec le moins de vitesse ou qui a perdu le round précèdent reçois le disque**
 
 ![3](https://github.com/user-attachments/assets/6f25e01c-7235-4acc-b768-63ff92f33366)
 ***
