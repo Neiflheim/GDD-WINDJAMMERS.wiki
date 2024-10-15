@@ -6,3 +6,5 @@
 1. [Gameplay](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Gameplay)
    1. [Contrôle des Déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-d%C3%A9placements)
    1. [Contrôle des Lancés](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-lanc%C3%A9s)
+
+1. [Personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)
