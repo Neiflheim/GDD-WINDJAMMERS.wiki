@@ -3,7 +3,7 @@ Le gameplay de **Windjammers** repose sur des mécaniques simples mais il est à
 Les aspects de la **Loop de Gameplay** sont : 
 
 * Choix du Mode de Jeu
-* Choix des Personnages
+* Choix des [Personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)
 * Choix des Arènes
 * Phase de Jeu
 * [Contrôle des déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4le-des-d%C3%A9placements)
