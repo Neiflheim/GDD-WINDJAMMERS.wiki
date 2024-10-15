@@ -3,5 +3,5 @@ Le gameplay de **Windjammers** repose sur des mécaniques simples mais il est à
 Les aspects du **Gameplay** sont : 
 
 * [Mécaniques de déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/M%C3%A9caniques-de-d%C3%A9placements)
-* 
+* [Mécaniques de lancés](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/M%C3%A9caniques-de-Lanc%C3%A9s)
 * [Score](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)
