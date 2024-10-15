@@ -60,7 +60,7 @@ Ils sont réparties en différentes catégories :
 * **Dextérité** : D
 * **Coup Spécial** : _Rocket Diagonal_. Le disque volant faire de petits zigzags qui augmente de taille de plus en plus.
 ***
-### **Jordi Costa**
+### **Loris Biaggi**
 ![biaggi](https://github.com/user-attachments/assets/e0ca86c1-5ebb-4028-ba55-3d81228bb455)
 
 * **Pays** : Italie
