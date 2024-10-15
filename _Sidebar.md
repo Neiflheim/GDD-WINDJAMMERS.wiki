@@ -8,7 +8,7 @@
    1. Mécanique de lancé
    1. Compte du score
 
-1. Contrôles
+1. [Contrôles](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4les)
 
 1. [Personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)
 
