@@ -1,6 +1,6 @@
 ![Controles](https://github.com/user-attachments/assets/8cbca393-282a-4bfb-b3cf-b2ae364bcba9)
 
-Les déplacements peuvent se faire lorsque le joueurs n'as pas le disque volant.
+Lorsque le joueur n'a pas le disque volant, il est en mode défense. Toutes les commandes sont utilisées pour se déplacer.
 
 # Déplacements
 ***
