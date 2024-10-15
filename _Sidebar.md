@@ -14,4 +14,4 @@
 
 1. [Arènes](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Ar%C3%A8nes)
 
-1. [Round Bonus](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Mini%E2%80%90Jeux)
+1. [Round Bonus](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Round-Bonus)
