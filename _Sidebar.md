@@ -4,7 +4,7 @@
    1. [Phase de Jeu](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Phase-de-Jeu)
 
 1. [Gameplay](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Gameplay)
-   1. Mécanique de déplacements
+   1. [Mécaniques de déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/M%C3%A9caniques-de-d%C3%A9placements)
    1. Mécanique de lancé
    1. Compte du score
 
