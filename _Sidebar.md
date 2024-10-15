@@ -6,7 +6,7 @@
 1. [Gameplay](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Gameplay)
    1. [Mécaniques de déplacements](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/M%C3%A9caniques-de-d%C3%A9placements)
    1. Mécanique de lancé
-   1. Compte du score
+   1. [Score](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)
 
 1. [Contrôles](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4les)
 
