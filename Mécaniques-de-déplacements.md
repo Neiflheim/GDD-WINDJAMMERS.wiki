@@ -1,12 +1,12 @@
 ## Les déplacements
-Le joueur peux se déplacer seulement s'il ne possède pas le disque volant.
+Le joueur peux se déplacer **seulement s'il ne possède pas le disque volant**.
 
-Lors de ses déplacement, si le disque volant cogne de dos du personnage celui-ci est tombe à terre et est immobiliser 3 secondes. L'immobilisation envoie également le disque en l'air comme lors d'un contre.
+Lors de ses déplacement, si le disque volant cogne de dos du personnage celui-ci est tombe à terre et est **immobiliser 3 secondes**. L'immobilisation envoie également le disque en l'air comme lors d'un contre.
 
 ![stun1](https://github.com/user-attachments/assets/9034de51-0202-4581-89fc-62dbb62df2f5)
 ![stun2](https://github.com/user-attachments/assets/f2045bef-5141-4666-a869-0f7b61b39450)
 ![stun3](https://github.com/user-attachments/assets/c0f8ddc4-f6e5-4bbb-9904-7b14176ba8e4)
 ***
 ## Le Dash
-Le dash se lance instantanément à l'appuie du bouton A mais a un temps de recovery. Un dash ne peux donc pas être utiliser instantanément après un autre dash.
+Le dash se **lance instantanément** à l'appuie du bouton A mais a un **temps de recovery**. Un dash ne peux donc pas être utiliser instantanément après un autre dash.
 ***
