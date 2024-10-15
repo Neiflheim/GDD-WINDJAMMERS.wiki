@@ -1,5 +1,7 @@
 ![logo](https://github.com/user-attachments/assets/ff22aa83-c4e4-442b-b55b-c941638831bc)
 
+* **Développer** : Data East (Japon)
+* **Année de sortie** : 1994
 #   Genre et Concept
 ***
 
