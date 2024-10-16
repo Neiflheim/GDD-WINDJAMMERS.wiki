@@ -62,3 +62,9 @@ Une fois le **coup spécial chargé**, il existe plusieurs façons de l'utiliser
 
 Il est également possible de renvoyer le coup spécial de son adversaire en effectuant un lancé rapide juste après avoir rattrapé le coup spécial adverse.
 ***
+
+# Contre
+Quand le disque volant lancé par l'adversaire arrive sur le personnage il peut **Contrer** le lancé. Il faut appuyer sur A en étant immobile au moment ou le disque est sur le joueur. Le disque est alors envoyé en l'air.
+
+![contre](https://github.com/user-attachments/assets/0d3fe87f-9165-4d84-ba8a-a61bf5a39a9f)
+![contre2](https://github.com/user-attachments/assets/47acf800-f9b9-4a6b-a360-538ca6bcdc05)
