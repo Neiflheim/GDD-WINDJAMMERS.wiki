@@ -50,10 +50,6 @@ En visant dans les mêmes directions que pour faire un lancé classique mais en 
 ***
 Pour pouvoir effectuer un **coup spécial**, il faut : 
 
-* Appuyer sur A sans bouger pile au moment ou le disque volant arrive sur le personnage :
-
-![ult1](https://github.com/user-attachments/assets/162c5f6a-48ae-4e7f-8a4e-be1893003e63)
-
 * Rester sous le disque pour charger le coup spécial (marche aussi en restant sur l'emplacement d'atterrissage d'un lob) : 
 
 ![ult2](https://github.com/user-attachments/assets/1a95985c-c5a2-4b6e-851f-2363b7acb9d8)
