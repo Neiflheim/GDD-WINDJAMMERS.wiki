@@ -8,9 +8,15 @@ Lors de ses déplacement, si le personnage n'est pas face au disque volant quand
 ![stun3](https://github.com/user-attachments/assets/c0f8ddc4-f6e5-4bbb-9904-7b14176ba8e4)
 ***
 ## Le Dash
-Le dash se **lance instantanément** à l'appuie du bouton A mais a un **temps de recovery**. Un dash ne peux donc pas être utiliser instantanément après un autre dash.
-* Lancement instantané Dash : 
+Le **dash** se **lance instantanément** à l'appuie du bouton A mais a un **temps de recovery**. Un **dash** ne peux donc pas être utiliser instantanément après un autre **dash**.
+* **Lancement instantané** Dash : 
 <img src="https://github.com/user-attachments/assets/7625bd60-4d9c-48a8-8cd5-b0c353ba5c39" alt="Image" height="325" width="422">
 <img src="https://github.com/user-attachments/assets/0dcaf5e7-6666-42c0-be76-f19613d30023" alt="Image" height="325" width="422">
+
+***
+* **Temps de recovery** à la fin du Dash : 
+1. 6 loop de ces deux sprites en alternance : 
+<img src="https://github.com/user-attachments/assets/28f4bd8d-93bf-458f-bdb8-f4e79b8f7d53" alt="Image" height="325" width="422">
+<img src="https://github.com/user-attachments/assets/c0541c5c-0e1e-4956-be1b-5bfe42e501ec" alt="Image" height="325" width="422">
 
 ***
