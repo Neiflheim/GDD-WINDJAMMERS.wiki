@@ -15,8 +15,19 @@ Le **dash** se **lance instantanément** à l'appuie du bouton A mais a un **tem
 
 ***
 * **Temps de recovery** à la fin du Dash : 
-1. 6 loop de ces deux sprites en alternance : 
+
+**1.** 6 loop de ces deux sprites en alternance : 
+
 <img src="https://github.com/user-attachments/assets/28f4bd8d-93bf-458f-bdb8-f4e79b8f7d53" alt="Image" height="325" width="422">
 <img src="https://github.com/user-attachments/assets/c0541c5c-0e1e-4956-be1b-5bfe42e501ec" alt="Image" height="325" width="422">
+
+***
+
+**2.** Le personnage se relève : 
+
+<img src="https://github.com/user-attachments/assets/d6f90d50-3bbd-468d-a74d-55396bbf84a0" alt="Image" height="325" width="422">
+<img src="https://github.com/user-attachments/assets/d076259f-69fa-4259-b506-f39e3952314f" alt="Image" height="325" width="422">
+<img src="https://github.com/user-attachments/assets/509971a3-a5cc-4dee-96f4-5d56ee5a435c" alt="Image" height="325" width="422">
+<img src="https://github.com/user-attachments/assets/700a1a08-1a3a-48c3-9ac9-7a878c78e20d" alt="Image" height="325" width="422">
 
 ***
