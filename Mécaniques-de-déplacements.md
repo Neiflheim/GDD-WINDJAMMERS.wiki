@@ -30,4 +30,5 @@ Le **dash** se **lance instantanément** à l'appuie du bouton A mais a un **tem
 <img src="https://github.com/user-attachments/assets/509971a3-a5cc-4dee-96f4-5d56ee5a435c" alt="Image" height="325" width="422">
 <img src="https://github.com/user-attachments/assets/700a1a08-1a3a-48c3-9ac9-7a878c78e20d" alt="Image" height="325" width="422">
 
+L'**animation de recovery** dure au total 16 frames.
 ***
