@@ -50,7 +50,7 @@ En visant dans les mêmes directions que pour faire un lancé classique mais en 
 ***
 Pour pouvoir effectuer un **coup spécial**, il faut : 
 
-* Rester sous le disque pour charger le coup spécial (marche aussi en restant sur l'emplacement d'atterrissage d'un lob) : 
+* Rester sur l'emplacement d'atterrissage du disque lorsqu'il est en l'air pour charger le coup spécial : 
 
 ![ult2](https://github.com/user-attachments/assets/1a95985c-c5a2-4b6e-851f-2363b7acb9d8)
 
