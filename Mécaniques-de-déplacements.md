@@ -9,9 +9,8 @@ Lors de ses déplacement, si le personnage n'est pas face au disque volant quand
 ***
 ## Le Dash
 Le dash se **lance instantanément** à l'appuie du bouton A mais a un **temps de recovery**. Un dash ne peux donc pas être utiliser instantanément après un autre dash.
-* Lancement Dash : 
-
-![dashstart1](https://github.com/user-attachments/assets/7625bd60-4d9c-48a8-8cd5-b0c353ba5c39)
-![dashstart2](https://github.com/user-attachments/assets/0dcaf5e7-6666-42c0-be76-f19613d30023)
+* Lancement instantané Dash : 
+<img src="https://github.com/user-attachments/assets/7625bd60-4d9c-48a8-8cd5-b0c353ba5c39" alt="Image" height="400" width="520">
+<img src="https://github.com/user-attachments/assets/0dcaf5e7-6666-42c0-be76-f19613d30023" alt="Image" height="400" width="520">
 
 ***
