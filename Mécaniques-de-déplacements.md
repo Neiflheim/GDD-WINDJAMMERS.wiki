@@ -1,7 +1,7 @@
 ## Les déplacements
-Le joueur peux se déplacer **seulement s'il ne possède pas le disque volant**.
+Le joueur peut se déplacer **seulement s'il ne possède pas le disque volant**.
 
-Lors de ses déplacement, si le personnage n'est pas face au disque volant quand il lui arrive dessus, le personnage tombe à terre et est **immobiliser 3 secondes**. L'immobilisation envoie également le disque en l'air comme lors d'un contre.
+Lors de ses déplacements, si le personnage n'est pas face au disque volant quand il lui arrive dessus, le personnage tombe à terre et est **immobilisé 3 secondes**. L'immobilisation envoie également le disque en l'air, comme lors d'un contre.
 
 ![stun1](https://github.com/user-attachments/assets/9034de51-0202-4581-89fc-62dbb62df2f5)
 ![stun2](https://github.com/user-attachments/assets/f2045bef-5141-4666-a869-0f7b61b39450)
