@@ -8,7 +8,7 @@ Lors de ses déplacements, si le personnage n'est pas face au disque volant quan
 ![stun3](https://github.com/user-attachments/assets/c0f8ddc4-f6e5-4bbb-9904-7b14176ba8e4)
 ***
 ## Le Dash
-Le **dash** se **lance instantanément** à l'appuie du bouton A mais a un **temps de recovery**. Un **dash** ne peux donc pas être utiliser instantanément après un autre **dash**.
+Le **dash** se **lance instantanément** à l'appui du bouton A mais a un **temps de recovery**. Un **dash** ne peut donc pas être utilisé instantanément après un autre **dash**.
 * **Lancement instantané** Dash : 
 <img src="https://github.com/user-attachments/assets/7625bd60-4d9c-48a8-8cd5-b0c353ba5c39" alt="Image" height="325" width="422">
 <img src="https://github.com/user-attachments/assets/0dcaf5e7-6666-42c0-be76-f19613d30023" alt="Image" height="325" width="422">
