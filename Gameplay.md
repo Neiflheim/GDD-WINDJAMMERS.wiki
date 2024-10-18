@@ -1,4 +1,4 @@
-Le gameplay de **Windjammers** repose sur des mécaniques simples mais il est à la fois dynamique et stratégique. Deux joueurs (ou joueur contre ordinateur) s'affronte sur un terrain en envoyant un disque volant d'un côté à l'autre avec pour objectif de marquer des points en le faisant passer dans les zones de but adverses.
+Le gameplay de **Windjammers** repose sur des mécaniques simples, mais il est à la fois dynamique et stratégique. Deux joueurs (ou joueur contre ordinateur) s'affrontent sur un terrain en envoyant un disque volant d'un côté à l'autre avec pour objectif de marquer des points en le faisant passer dans les zones de but adverses.
 
 Les aspects du **Gameplay** sont : 
 
