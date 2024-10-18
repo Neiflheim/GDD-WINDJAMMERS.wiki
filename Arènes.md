@@ -48,7 +48,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 * **Taille** : Même taille que lawn
 * **Ordre zone de points** : Jaune - Rouge - Jaune
 * **Pourcentage de zone rouge** : 30%
-* **Barrières** : Deux barrières vertes placés sur la ligne du centre de part et d'autre du milieu.
+* **Barrières** : Deux barrières vertes placées sur la ligne du centre de part et d'autre du milieu.
 ***
 ## Stadium
 <img src="https://github.com/user-attachments/assets/9675ab56-1914-46dc-9911-05d5996c2e51" alt="Image" height="400" width="520">
@@ -56,6 +56,6 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 * **Description** : Représente un stade intérieur avec un sol en parquet.
 * **Taille** : La plus grande
 * **Ordre zone de points** : Jaune - Rouge - Jaune
-* **Pourcentage de zone rouge** : Initialement très petite, environ 10%. Cependant, tout les deux buts en zone jaune ou un but en zone rouge, la zone rouge de l'autre joueur s'agrandit de 25%. Une fois un but marqué dans une zone rouge agrandit, elle récupère sa taille initiale. Entre chaque round la zone rouge garde sa taille agrandit.
+* **Pourcentage de zone rouge** : Initialement très petite, environ 10%. Cependant, tous les deux buts en zone jaune ou un but en zone rouge, la zone rouge de l'autre joueur s'agrandit de 25%. Une fois un but marqué dans une zone rouge agrandie, elle récupère sa taille initiale. Entre chaque round, la zone rouge garde sa taille agrandie.
 * **Barrières** : Non
 ***
