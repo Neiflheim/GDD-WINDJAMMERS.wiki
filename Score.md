@@ -1,4 +1,4 @@
-Le premier joueur a gagner deux **deux rounds** gagne le match. Un round dure **60 secondes**.
+Le premier joueur à gagner deux **deux rounds** gagne le match. Un round dure **60 secondes**.
 
 Lors des phases de jeu, il existe **deux moyens** pour gagner le round : 
 * Atteindre ou dépasser 12 points
