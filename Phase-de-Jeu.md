@@ -1,14 +1,14 @@
 Une fois l'Arène choisie, la **Phase de Jeu** se lance. Elle se déroule de cette manière : 
 ***
-1. **Affichage du versus des personnage**
+1. **Affichage du versus des personnages**
 
 ![versus perso](https://github.com/user-attachments/assets/a12f8aa1-8dac-464d-8d38-2d6b00431218)
 ***
-2. **Apparition de l'arène, des personnages,, du round et du set, des zones de but ainsi que leurs points**
+2. **Apparition de l'arène, des personnages, du round et du set, des zones de but ainsi que leurs points**
 
 ![2](https://github.com/user-attachments/assets/d39fec01-ec6e-4d98-aff2-08077c6d62e5)
 ***
-3. **Le joueur avec le moins de vitesse ou qui a perdu le round précèdent reçois le disque**
+3. **Le joueur avec le moins de vitesse ou qui a perdu le round précédent reçoit le disque**
 
 ![3](https://github.com/user-attachments/assets/6f25e01c-7235-4acc-b768-63ff92f33366)
 ***
@@ -40,7 +40,7 @@ Une fois l'Arène choisie, la **Phase de Jeu** se lance. Elle se déroule de cet
 
 ![10](https://github.com/user-attachments/assets/dd8667c1-7347-4a94-b009-a5c1cf26e5b3)
 ***
-11. Affichage du gagnant une fois qu'un joueur à gagné 2 sets
+11. Affichage du gagnant une fois qu'un joueur a gagné 2 sets
 
 ![11](https://github.com/user-attachments/assets/b12fac25-352d-460d-a6aa-38485802f57a)
 ***
