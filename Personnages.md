@@ -6,7 +6,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 # Les Personnages
 ***
-Ils sont réparties en différentes catégories : 
+Ils sont répartis en différentes catégories : 
 * **Débutant** : rapide et peu puissant
 * **Intermédiaire** : moyennement rapide et moyennement puissant
 * **Expert** : lent et très puissant
