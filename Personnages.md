@@ -41,7 +41,7 @@ Ils sont répartis en différentes catégories :
 * **Vitesse de déplacement** : B
 * **Vitesse de Dash** : E
 * **Dextérité** : A
-* **Coup Spécial** : _Sideburner_. Envoie le disque volant sur un des cotés de l'arène, il longe le côté en accélérant de plus en plus.
+* **Coup Spécial** : _Sideburner_. Envoie le disque volant sur un des côtés de l'arène, il longe le côté en accélérant de plus en plus.
 ***
 
 ## Les Intermédiaires
@@ -58,7 +58,7 @@ Ils sont répartis en différentes catégories :
 * **Vitesse de déplacement** : D
 * **Vitesse de Dash** : B
 * **Dextérité** : D
-* **Coup Spécial** : _Rocket Diagonal_. Le disque volant faire de petits zigzags qui augmente de taille de plus en plus.
+* **Coup Spécial** : _Rocket Diagonal_. Le disque volant fait de petits zigzags qui augmentent de taille de plus en plus.
 ***
 ### **Loris Biaggi**
 ![biaggi](https://github.com/user-attachments/assets/e0ca86c1-5ebb-4028-ba55-3d81228bb455)
@@ -90,7 +90,7 @@ Ils sont répartis en différentes catégories :
 * **Vitesse de déplacement** : E
 * **Vitesse de Dash** : D
 * **Dextérité** : E
-* **Coup Spécial** : _Missle Throw_. Le disque volant est envoyé sur les murs et rebondi très vite et très fort.
+* **Coup Spécial** : _Missle Throw_. Le disque volant est envoyé sur les murs et rebondit très vite et très fort.
 ***
 ### **Klaus Wessel**
 ![wessel](https://github.com/user-attachments/assets/6088a703-628d-46ae-bf9a-afc5e8512f0f)
