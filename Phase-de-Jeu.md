@@ -36,11 +36,11 @@ Une fois l'Arène choisie, la **Phase de Jeu** se lance. Elle se déroule de cet
 
 ![9](https://github.com/user-attachments/assets/ef8a6f01-d2b3-45d7-b847-8d0dd12b2691)
 ***
-10. Une fois le temps fini ou le premier joueur arrivé à 12 ou plus, affichage du comptage des sets
+10. **Une fois le temps fini ou le premier joueur arrivé à 12 ou plus, affichage du comptage des sets**
 
 ![10](https://github.com/user-attachments/assets/dd8667c1-7347-4a94-b009-a5c1cf26e5b3)
 ***
-11. Affichage du gagnant une fois qu'un joueur a gagné 2 sets
+11. **Affichage du gagnant une fois qu'un joueur a gagné 2 sets**
 
 ![11](https://github.com/user-attachments/assets/b12fac25-352d-460d-a6aa-38485802f57a)
 ***
