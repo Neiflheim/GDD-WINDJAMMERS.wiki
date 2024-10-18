@@ -1,7 +1,7 @@
 # Choix des Personnages
 ***
 ![Choix_Personnages](https://github.com/user-attachments/assets/becbb28e-3c0c-4063-b99a-3280f420ae1c)
-La première étapes est de **sélectionner chacun son personnages** en JcJ. En jouant contre l'ordinateur, il **choisit aléatoirement son personnages**.
+La première étape est de **sélectionner chacun son personnage** en JcJ. En jouant contre l'ordinateur, il **choisit aléatoirement son personnage**.
 ***
 
 # Les Personnages
