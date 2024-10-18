@@ -35,11 +35,11 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 ## Concrete
 <img src="https://github.com/user-attachments/assets/0872936b-d689-447c-a695-e1db0944d849" alt="Image" height="400" width="520">
 
-* **Description** : Représente un terrain goudronné en exterieur.
+* **Description** : Représente un terrain goudronné en extérieur.
 * **Taille** : Même taille que lawn
 * **Ordre zone de points** : Rouge - Jaune - Rouge
 * **Pourcentage de zone rouge** : 10%
-* **Barrières** : Deux barrières jaunes rebondissantes placés sur la ligne centrale à 1/4 et 3/4 en partant du haut du terrain.
+* **Barrières** : Deux barrières jaunes rebondissantes placées sur la ligne centrale à 1/4 et 3/4 en partant du haut du terrain.
 ***
 ## Clay
 <img src="https://github.com/user-attachments/assets/f74b8d67-8952-492b-bfe8-9e0fb1ebd1d3" alt="Image" height="400" width="520">
