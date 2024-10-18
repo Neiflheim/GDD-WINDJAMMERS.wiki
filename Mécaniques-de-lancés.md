@@ -6,7 +6,7 @@ La **puissance** et la **distance**  vont :
 * être maximale si le joueur était immobile lorsqu'il l'attrape et décroirent avec un déplacement plus important
 ***
 ## Coups Spéciaux
-Il existe plusieurs façon de **charger un coup spécial** : 
+Il existe plusieurs façons de **charger un coup spécial** : 
 * **Contrer** pour envoyer le disque en l'air et rester dessous pour le charger
 
 ![fcontre1](https://github.com/user-attachments/assets/91e644e3-1aba-4db2-86a4-23b961201004)
