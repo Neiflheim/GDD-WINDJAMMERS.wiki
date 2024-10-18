@@ -21,12 +21,12 @@ Ils sont répartis en différentes catégories :
 * **Poids** : 55kg
 * **Age** : 22
 * **Rapidité / Puissance** : 90% / 10%
-* **Vitesse de lancé** : F (moyenne : 82.44km/h)
+* **Vitesse de lancée** : F (moyenne : 82.44km/h)
 * **Puissance des effets** : A
 * **Vitesse de déplacement** : A
 * **Vitesse de Dash** : F
 * **Dextérité** : B
-* **Coups Spéciaux** : _Lightning Wave_ ou _Fire Snake_. Elle lance le disque en une vague de flamme qui serpente l'arène.
+* **Coups Spéciaux** : _Lightning Wave_ ou _Fire Snake_. Elle lance le disque en une vague de flammes qui serpente l'arène.
 ***
 ### **Beeho Yoo**
 ![yoo](https://github.com/user-attachments/assets/571c8764-3e31-407f-9c5e-5529d597cd73)
@@ -36,7 +36,7 @@ Ils sont répartis en différentes catégories :
 * **Poids** : 73kg
 * **Age** : 20
 * **Rapidité / Puissance** : 80% / 20%
-* **Vitesse de lancé** : E (moyenne : 86.96km/h)
+* **Vitesse de lancée** : E (moyenne : 86.96km/h)
 * **Puissance des effets** : B
 * **Vitesse de déplacement** : B
 * **Vitesse de Dash** : E
@@ -53,7 +53,7 @@ Ils sont répartis en différentes catégories :
 * **Poids** : 105kg
 * **Age** : 24
 * **Rapidité / Puissance** : 60% / 40%
-* **Vitesse de lancé** : D (moyenne : 94.76km/h)
+* **Vitesse de lancée** : D (moyenne : 94.76km/h)
 * **Puissance des effets** : C
 * **Vitesse de déplacement** : D
 * **Vitesse de Dash** : B
@@ -68,7 +68,7 @@ Ils sont répartis en différentes catégories :
 * **Poids** : 110kg
 * **Age** : 23
 * **Rapidité / Puissance** : 50% / 50%
-* **Vitesse de lancé** : C (moyenne : 98.99km/h)
+* **Vitesse de lancée** : C (moyenne : 98.99km/h)
 * **Puissance des effets** : D
 * **Vitesse de déplacement** : C
 * **Vitesse de Dash** : C
@@ -85,7 +85,7 @@ Ils sont répartis en différentes catégories :
 * **Poids** : 125kg
 * **Age** : 23
 * **Rapidité / Puissance** : 30% / 70%
-* **Vitesse de lancé** : A (moyenne : 104.64km/h)
+* **Vitesse de lancée** : A (moyenne : 104.64km/h)
 * **Puissance des effets** : F
 * **Vitesse de déplacement** : E
 * **Vitesse de Dash** : D
@@ -100,7 +100,7 @@ Ils sont répartis en différentes catégories :
 * **Poids** : 122kg
 * **Age** : 24
 * **Rapidité / Puissance** : 20% / 80%
-* **Vitesse de lancé** : B (moyenne : 101.27km/h)
+* **Vitesse de lancée** : B (moyenne : 101.27km/h)
 * **Puissance des effets** : E
 * **Vitesse de déplacement** : F
 * **Vitesse de Dash** : A
