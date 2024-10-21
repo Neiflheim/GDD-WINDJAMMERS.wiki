@@ -12,7 +12,7 @@
 * Jeu vidéo d'action
 
 ## Concept
-C'est un jeu en vue de dessus à un ou deux joueurs en Joueur contre Joueur ou Joueur contre Ordinateur. Il fait s'affronter les joueurs sur différentes arènes avec chaque joueur de son côté du terrain. Ils peuvent se déplacer librement (haut, bas, gauche, droite) sur leur moitié de terrain.
+C'est un jeu en vue de dessus à un ou deux joueurs en Joueur contre Joueur ou Joueur contre Ordinateur. Il fait s'affronter les joueurs sur différentes arènes avec chaque joueur de son côté du terrain. Ils peuvent se déplacer seulement sur leur moitié de terrain.
 ***
 
 #   But du jeu
