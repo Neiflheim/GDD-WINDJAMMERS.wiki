@@ -1,6 +1,6 @@
 Une fois l'Arène choisie, la **Phase de Jeu** se lance. Elle se déroule de cette manière : 
 ***
-1. **Affichage du versus des personnages**
+1. **Affichage du versus des [personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)**
 
 ![versus perso](https://github.com/user-attachments/assets/a12f8aa1-8dac-464d-8d38-2d6b00431218)
 ***
