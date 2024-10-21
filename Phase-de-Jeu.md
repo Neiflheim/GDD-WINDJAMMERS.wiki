@@ -4,7 +4,7 @@ Une fois l'Arène choisie, la **Phase de Jeu** se lance. Elle se déroule de cet
 
 ![versus perso](https://github.com/user-attachments/assets/a12f8aa1-8dac-464d-8d38-2d6b00431218)
 ***
-2. **Apparition de l'[arène](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Ar%C3%A8nes), des personnages, du round et du set, des zones de but ainsi que leurs points**
+2. **Apparition de l'[arène](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Ar%C3%A8nes), des [personnages](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages), du round et du set, des zones de but ainsi que leurs [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)**
 
 ![2](https://github.com/user-attachments/assets/d39fec01-ec6e-4d98-aff2-08077c6d62e5)
 ***
