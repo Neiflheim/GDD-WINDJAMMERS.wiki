@@ -1,7 +1,7 @@
 # Choix des Arènes
 <img src="https://github.com/user-attachments/assets/e640d8a6-03b0-4ed9-9054-6ae782c516e4" alt="Image" height="500" width="650">
 
-La première étape est de **sélectionner chacun son personnage** en JcJ. En jouant contre l'ordinateur, il **choisit aléatoirement son personnage**.
+La première étape est de **sélectionner chacun son personnage** en JcJ. En jouant contre l'ordinateur, il **choisit aléatoirement son [personnage](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages)**.
 ***
 
 # Les Arènes
