@@ -8,7 +8,7 @@ Si les joueurs ont le même nombre de points à la fin du compteur, ils gagnent 
 ***
 ## Marquer des points
 ### Lancer
-Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et rouges de l'adversaire.
+Pour marquer des points, il suffit de [lancer le disque](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4les) dans les zones jaunes et rouges de l'adversaire.
 * **Zone Jaune** : 3 points
 * **Zone Rouge** : 5 points
 
@@ -17,7 +17,7 @@ Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et 
 ![zone_3](https://github.com/user-attachments/assets/60b92b1b-f538-4a78-90ac-2884a7d2a3ab)
 
 ### Lob
-Un lob réussi donne 2 points.
+Un [lob](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Contr%C3%B4les) réussi donne 2 points.
 
 <img src="https://github.com/user-attachments/assets/389cd227-9cbb-40e4-b7bc-cef53d763120" alt="Image" height="400" width="520">
 
