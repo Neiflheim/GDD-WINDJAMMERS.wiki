@@ -32,7 +32,7 @@ Une fois l'Arène choisie, la **Phase de Jeu** se lance. Elle se déroule de cet
 
 ![8](https://github.com/user-attachments/assets/c0d5dbd2-aac4-4a8a-80ff-d387c26d41fe)
 ***
-9. **Affichage des scores**
+9. **Affichage des [scores](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)**
 
 ![9](https://github.com/user-attachments/assets/ef8a6f01-d2b3-45d7-b847-8d0dd12b2691)
 ***
