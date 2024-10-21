@@ -10,7 +10,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 * **Description** : L'arène la plus basique qui représente une arène sur une plage.
 * **Taille** : La plus petite
-* **Ordre zone de points** : Jaune - Rouge - Jaune
+* **Ordre zone de [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)** : Jaune - Rouge - Jaune
 * **Pourcentage de zone rouge** : 33%
 * **Barrières** : Non
 ***
@@ -19,7 +19,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 * **Description** : Représente un terrain extérieur sur gazon.
 * **Taille** : La seconde plus grande
-* **Ordre zone de points** : Jaune - Rouge - Jaune
+* **Ordre zone de [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)** : Jaune - Rouge - Jaune
 * **Pourcentage de zone rouge** : 25%
 * **Barrières** : Non
 ***
@@ -28,7 +28,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 * **Description** : Représente un terrain carrelé dans un style usine.
 * **Taille** : La seconde plus petite
-* **Ordre zone de points** : Rouge - Jaune - Rouge
+* **Ordre zone de [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)** : Rouge - Jaune - Rouge
 * **Pourcentage de zone rouge** : 20%
 * **Barrières** : Non
 ***
@@ -37,7 +37,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 * **Description** : Représente un terrain goudronné en extérieur.
 * **Taille** : Même taille que lawn
-* **Ordre zone de points** : Rouge - Jaune - Rouge
+* **Ordre zone de [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)** : Rouge - Jaune - Rouge
 * **Pourcentage de zone rouge** : 10%
 * **Barrières** : Deux barrières jaunes rebondissantes placées sur la ligne centrale à 1/4 et 3/4 en partant du haut du terrain.
 ***
@@ -46,7 +46,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 * **Description** : Représente un terrain extérieur sur terre battue.
 * **Taille** : Même taille que lawn
-* **Ordre zone de points** : Jaune - Rouge - Jaune
+* **Ordre zone de [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)** : Jaune - Rouge - Jaune
 * **Pourcentage de zone rouge** : 30%
 * **Barrières** : Deux barrières vertes placées sur la ligne du centre de part et d'autre du milieu.
 ***
@@ -55,7 +55,7 @@ La première étape est de **sélectionner chacun son personnage** en JcJ. En jo
 
 * **Description** : Représente un stade intérieur avec un sol en parquet.
 * **Taille** : La plus grande
-* **Ordre zone de points** : Jaune - Rouge - Jaune
+* **Ordre zone de [points](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Score)** : Jaune - Rouge - Jaune
 * **Pourcentage de zone rouge** : Initialement très petite, environ 10%. Cependant, tous les deux buts en zone jaune ou un but en zone rouge, la zone rouge de l'autre joueur s'agrandit de 25%. Une fois un but marqué dans une zone rouge agrandie, elle récupère sa taille initiale. Entre chaque round, la zone rouge garde sa taille agrandie.
 * **Barrières** : Non
 ***
