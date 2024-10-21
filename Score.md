@@ -9,8 +9,8 @@ Si les joueurs ont le même nombre de points à la fin du compteur, ils gagnent 
 ## Marquer des points
 ### Lancer
 Pour marquer des points, il suffit de lancer le disque dans les zones jaunes et rouges de l'adversaire.
-* Zone Jaune : 3 points
-* Zone Rouge : 5 points
+* **Zone Jaune** : 3 points
+* **Zone Rouge** : 5 points
 
 ![plage](https://github.com/user-attachments/assets/49fc394d-45bf-4c75-9c91-1b38424250a5)
 ![zone_2](https://github.com/user-attachments/assets/1d456f39-40ec-4799-817a-b3a32010cb9a)
