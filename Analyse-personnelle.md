@@ -1,7 +1,7 @@
 # Points forts
 * **Dynamique**
 * **Facile d'accès** pour une première partie, mais **très technique** si approfondi
-* **Enchainement des parties rapides** 
+* **Enchaînement des parties rapides** 
 * **Entraînant** : toujours envie de relancer pour prendre sa revanche ou refaire un match avec un autre personnage ou sur une arène différente
 
 ***
