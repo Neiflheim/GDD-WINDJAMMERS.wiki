@@ -15,6 +15,7 @@
 # Améliorations possibles
 * Nombre de rounds gagnants, temps d'un round **customisable**
 * **Nouvelles arènes** avec nouvelles mécaniques
+* **Nouveaux personnages** avec nouvelles statistique et coups spéciaux
 * **Nouvelles mécaniques de jeu** : 
    * Nouveaux styles de tirs (amorti)
    * Nouveaux déplacements (saut)
