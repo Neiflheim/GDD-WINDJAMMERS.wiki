@@ -18,4 +18,4 @@
 
 1. [Round Bonus](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Round-Bonus)
 
-1. [Analyse personnelle](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Analyse)
+1. [Analyse personnelle](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Analyse-personnelle)
