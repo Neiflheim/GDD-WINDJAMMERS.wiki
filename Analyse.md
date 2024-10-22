@@ -5,6 +5,7 @@
 ***
 # Points faibles
 * Répétitif
+* Presque pas de mécaniques différentes sur les arènes
 
 ***
 # Améliorations possibles
