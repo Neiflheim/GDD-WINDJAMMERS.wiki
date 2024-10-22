@@ -2,7 +2,7 @@
 * **Dynamique** : déplacements, lancer instantanés
 * **Facile d'accès** pour une première partie, mais **très technique** si approfondi
 * **Enchaînement des parties rapides** 
-* **Entraînant** : toujours envie de relancer pour prendre sa revanche ou refaire un match avec un autre personnage ou sur une arène différente
+* **Entraînant** : toujours envie de relancer pour prendre sa revanche ou refaire un match avec un autre [personnage](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Personnages) ou sur une [arène](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Ar%C3%A8nes) différente
 * **[Rounds Bonus](https://github.com/Neiflheim/GDD-WINDJAMMERS/wiki/Round-Bonus)** entre les matchs apporte une dynamique en plus
 
 ***
