@@ -1,23 +1,23 @@
 # Points forts
 * **Dynamique** en jeu
-* **Facile d'accès** pour une première partie mais **très technique** si approfondi
+* **Facile d'accès** pour une première partie, mais **très technique** si approfondi
 * **Parties rapides**
-* **Entrainant** : toujours envie de relancer pour prendre sa revanche ou refaire un match avec un autre personnage ou sur une arène différente
+* **Entraînant** : toujours envie de relancer pour prendre sa revanche ou refaire un match avec un autre personnage ou sur une arène différente
 
 ***
 # Points faibles
 * **Répétitif**
 * **Arènes pas assez variées** : 
-   * juste 1 seule mécanique différente (rebond au milieu)
-   * juste 2 tailles différentes
+   * Juste 1 seule mécanique différente (rebond au milieu)
+   * Juste 2 tailles différentes
 
 ***
 # Améliorations possibles
-* Nombre de round gagnant, temps d'un round **customisable**
+* Nombre de rounds gagnants, temps d'un round **customisable**
 * **Nouvelles arènes** avec nouvelles mécaniques
 * **Nouvelles mécaniques de jeu** : 
-   * Nouveaux styles tirs (amorti)
+   * Nouveaux styles de tirs (amorti)
    * Nouveaux déplacements (saut)
-* **Multijoueur en ligne** avec partie classé
+* **Multijoueur en ligne** avec partie classée
 
 ***
