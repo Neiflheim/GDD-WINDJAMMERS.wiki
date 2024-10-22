@@ -17,11 +17,11 @@
 * Nombre de rounds gagnants, temps d'un round **customisable**
 * **Nouvelles arènes** avec nouvelles mécaniques : 
    * Casino : Nombre de points gagnés selon une roulette
-* **Nouveaux personnages** avec nouvelles statistique et coups spéciaux
+* **Nouveaux personnages** avec nouvelles statistiques et coups spéciaux
 * **Nouvelles mécaniques de jeu** : 
    * Nouveaux styles de tirs (amorti)
    * Nouveaux déplacements (saut)
-* **Nouveaux mode de jeux :** 2v2
+* **Nouveaux modes de jeux :** 2v2
 * **Multijoueur en ligne** avec partie classée
 
 ***
