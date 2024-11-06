@@ -1,4 +1,4 @@
-La **caméra** est en vue du **dessus** ou vue **top-down**. Elle permet de voir à l'écran : 
+La **caméra** est en vue du **dessus**, vue **isométrique**. Elle permet de voir à l'écran : 
 * Le **terrain de jeu au centre** avec les zones de points collées aux bords gauche et droit
 * **En bas au milieu l'arbitre** sur une chaise haute qui donne le disque aux joueurs (au début du round ou après qu'un joueur ait marqué des points)
 * **En haut au milieu**, un **panneau avec le score et le temps** plus du public autour
